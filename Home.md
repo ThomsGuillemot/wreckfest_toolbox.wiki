@@ -1,4 +1,4 @@
-#Prerequisite
+# Prerequisite
 You'll find a wreckfest Panel in the right menu of the 3D View (N shortcut). In this you'll find most of the tools and informations. Before using the exporter its better to check your Wreckfest path in the Addon Setting panel. If not set correctly, all the operator related to wreckfest tools (like build_asset.bat or bagedit) will not work
 # Tools
 ## Wreckfest Wrapper Node
