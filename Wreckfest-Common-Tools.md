@@ -3,7 +3,7 @@ You'll find a wreckfest Panel in the right menu of the 3D View (N shortcut). In 
 # Tools
 ## Wreckfest Wrapper Node
 The Wreckfest Wrapper Node is a Shader Node that allow you to set the textures of your materials, with a wreckfest naming display.
-It use a Principled BSDF shader in the end for maximum compatibility, and try to show your model in blender as close as it should appear in wreckfest
+It use a Principled BSDF shader in the end for maximum compatibility, and try to show your model in blender as close as it should appear in wreckfest   
 **Where to Find :** in the material node graph, do Shift+A -> Wreckfest -> Wreckfest Wrapper  
 **OR**   
 Add -> Wreckfest -> Wreckfest Wrapper.   
